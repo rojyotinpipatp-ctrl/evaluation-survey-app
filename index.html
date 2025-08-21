@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แบบสำรวจประเมินมนุษยสัมพันธ์นอกฝ่าย</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>แบบสำรวจรายชื่อประเมินมนุษยสัมพันธ์นอกฝ่าย</h1>
+        <form id="evaluationForm">
+            <div class="form-group">
+                <label for="yourName">ชื่อ - นามสกุล ตนเอง:</label>
+                <input type="text" id="yourName" name="yourName" required>
+            </div>
+
+            <div class="evaluators-section">
+                <h2>รายชื่อผู้ประเมินนอกฝ่าย</h2>
+                <p>กรุณาใส่รายชื่อฝ่ายการตลาดที่ทำงานร่วมกัน (สูงสุด 10 คน)</p>
+                <div id="evaluatorsList">
+                    <div class="evaluator-item">
+                        <label for="evaluator1">ชื่อ - นามสกุล ผู้ประเมิน 1:</label>
+                        <input type="text" name="evaluator" required>
+                    </div>
+                </div>
+                <button type="button" id="addEvaluatorBtn">เพิ่มรายชื่อ</button>
+            </div>
+
+            <button type="submit">บันทึกข้อมูล</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
